@@ -32,4 +32,5 @@ elif damping_ratio < 1:
     B = -1*damping_ratio*wn
     phi = math.atan((wd*x0)/(v0+damping_ratio*wn*x0))
     solution = (f"{A:.2f}*exp({B:.2f}t)*sin({wd:.2f}t+{phi:.2f})")
-    print(f"solution is:  {solution}")
+
+    print(solution)
